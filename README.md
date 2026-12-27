@@ -2,7 +2,7 @@
 
 **You play. Chat changes the rules.** Twitch viewers invent a mechanic, Codex writes a bounded rule, and the creator plays and approves its exact version before it enters an original airborne-foundry adventure.
 
-**[Open the live app](https://liveforge-iota.vercel.app)** · **[Watch the demo](https://youtu.be/ySAEy9HPHHw)** · [Field guide](https://liveforge-iota.vercel.app/guide) · [Evidence](docs/evidence/README.md) · [Current review status](docs/review-progress.md)
+**[Watch the demo](https://youtu.be/ySAEy9HPHHw)** · [Evidence](docs/evidence/README.md) · [Current review status](docs/review-progress.md)
 
 ![The production Studio with Gliding gap wedge after the courier lands across the gap](docs/evidence/surface-motion-2026-11-02/generation/live-landing.png)
 
@@ -108,4 +108,4 @@ The [review ledger](docs/review-progress.md) separates implementation, determini
 
 [MIT license](LICENSE) · [Original art, fonts and icon rights](docs/rights.md) · [Release manifest](docs/release-manifest.md)
 
-Private plans, credentials and local state are ignored. Canonical production origin: **https://liveforge-iota.vercel.app**. The [source repository](https://github.com/yadneshSalvi/LIVEFORGE) is public. The release manifest records current deployment, browser checks and completed revision 005 film delivery. Publication status is tracked separately; actual OBS capture remains a separate acceptance task.
+Private plans, credentials and local state are ignored. The [source repository](https://github.com/yadneshSalvi/LIVEFORGE) is public. The release manifest records current deployment, browser checks and completed revision 005 film delivery. Publication status is tracked separately; actual OBS capture remains a separate acceptance task.
